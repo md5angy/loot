@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=2 format=3 uid="uid://dsyxsipvihrw1"]
 
-[ext_resource path="res://scenes/bootstrap/project_foundation.gd" type="Script" id="1"]
+[ext_resource type="Script" path="res://scenes/bootstrap/project_foundation.gd" id="1"]
 
 [node name="ProjectFoundation" type="Control"]
 layout_mode = 3
@@ -31,6 +31,8 @@ offset_left = -260.0
 offset_top = -170.0
 offset_right = 260.0
 offset_bottom = 170.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_constants/separation = 18
 alignment = 1
 

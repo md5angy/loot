@@ -20,3 +20,9 @@
 - Aggiunti catalogo sperimentale, analisi delle 125 configurazioni e analisi degli stalli.
 - Aggiunto audit con classificazione **CONDITIONALLY READY**; nessun gameplay implementato.
 - Consolidata la baseline approvata: rulebook, Royal Reset, scenari di accettazione e ADR-0003.
+
+## 0.1.0 — Development Sprint 001
+
+- Definiti i contratti iniziali Core/Application/Presentation.
+- Implementati `LootCard` e `LootDeck` con shuffle seedable e validazione del mazzo.
+- Aggiunti test headless senza dipendenze esterne e Deck Playground separato.

@@ -15,8 +15,13 @@
 
 - 00.0 — Project Foundation: repository, bootstrap, documentazione e verifiche.
 - 00.1 — Game Design Specification: proposta storica a punti, superata da 00.1.1.
-- 00.1.1 — Royal Orders Game Design Reconciliation: catalogo, analisi e audit, in attesa di approvazione umana.
+- 00.1.1 — Royal Orders Game Design Reconciliation: chiusa, baseline approvata.
 - 00.1.2 — Art Direction Exploration: tre direzioni artistiche, nove concept complessivi; pianificata, non iniziata.
-- 00.2 — Architecture & Contracts: contratti tra layer e dati.
-- 00.3 — Technical Feasibility: prove tecniche mirate.
-- 00.4 — Foundation Audit: audit della base prima del gameplay.
+- 00.2 — Architecture & Contracts: baseline contratti definita nello Sprint 001.
+- 00.3 — Technical Feasibility: Godot 4.3 e runner headless verificati nello Sprint 001.
+- 00.4 — Foundation Audit: audit della base completato per il primo modello di dominio.
+
+## Sprint 001
+
+- 01.0 — Card Model & Deck: implementazione iniziale in corso; Card/Deck e test headless presenti.
+- 01.1 — Game State & Turn Flow: pianificata, non iniziata.

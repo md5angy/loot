@@ -32,8 +32,10 @@ In alternativa aprire `project.godot` nell'editor Godot 4.3 e avviare la scena p
 
 ## Stato e roadmap
 
-Stato corrente: fondazione tecnica e riconciliazione documentale Royal Orders. Non sono presenti motore delle regole, bot, networking o grafica definitiva.
+Stato corrente: fondazione tecnica, baseline Royal Orders e primo modello Card/Deck. Non sono presenti regole di partita, bot, networking o grafica definitiva.
 
 La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.md). La milestone 00.1.1 è chiusa documentalmente; le milestone successive restano pianificate e non iniziate.
 
 Il regolamento canonico approvato è [docs/design/loot-rulebook-v01.md](docs/design/loot-rulebook-v01.md); la validazione del catalogo è in [tools/analysis/validate-royal-orders.ps1](tools/analysis/validate-royal-orders.ps1).
+
+I contratti tecnici sono in [docs/architecture/core-contracts-v01.md](docs/architecture/core-contracts-v01.md). Per eseguire i test del modello Card/Deck: `.\tools\development\run-core-tests.ps1`.
