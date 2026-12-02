@@ -6,3 +6,16 @@
 - Aggiunta bootstrap scene avviabile con versione e pulsante Exit.
 - Aggiunta struttura repository, documentazione iniziale e script PowerShell di verifica.
 - Registrate visione, architettura prevista, direzione artistica, roadmap, decisioni e questioni aperte.
+
+## 0.0.1 — Milestone 00.1
+
+- Uniformato il nome applicazione a `LOOT!`.
+- Aggiunta la specifica preliminare di game design, con regolamento raccomandato, esempi, matrice decisionale, analisi di bilanciamento e scope del prototipo.
+- Aggiunto checkpoint umano con decisioni ancora da approvare.
+
+## 0.0.2 — Milestone 00.1.1
+
+- Introdotto The Royal Orders come nuovo sistema di vittoria documentale.
+- Marcati punti, target 10, round finale e spareggi come proposta storica superata.
+- Aggiunti catalogo sperimentale, analisi delle 125 configurazioni e analisi degli stalli.
+- Aggiunto audit con classificazione **CONDITIONALLY READY**; nessun gameplay implementato.

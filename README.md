@@ -1,10 +1,11 @@
 # LOOT!
 
-LOOT! è un gioco di carte fantasy 2D per Windows e Steam, centrato su memoria, deduzione, strategia e rischio. Questa repository contiene la fondazione tecnica della milestone 00.0; il gameplay non è ancora implementato.
+LOOT! è un gioco di carte fantasy 2D per Windows e Steam, centrato su memoria, deduzione, strategia e rischio. Questa repository contiene la specifica di game design della milestone 00.1.1; il gameplay non è ancora implementato.
 
 ## Obiettivi
 
 - Partite brevi e accessibili contro bot, con multiplayer online previsto in seguito.
+- Vittoria tramite tre ordini pubblici The Royal Orders e trofei T/S/P.
 - Presentazione da taverna medievale: tavolo verde rotondo, legno massiccio, goblin e carte leggibili.
 - Supporto iniziale italiano/inglese e modello buy-to-play senza pubblicità.
 
@@ -31,6 +32,6 @@ In alternativa aprire `project.godot` nell'editor Godot 4.3 e avviare la scena p
 
 ## Stato e roadmap
 
-Stato corrente: fondazione tecnica/documentale e bootstrap scene provvisoria. Non sono presenti regole, bot, networking o grafica definitiva.
+Stato corrente: fondazione tecnica e riconciliazione documentale Royal Orders. Non sono presenti motore delle regole, bot, networking o grafica definitiva.
 
-La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.md). Il prossimo passo è la specifica del game design nella milestone 00.1.
+La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.md). Il prossimo passo è l'approvazione umana della milestone 00.1.1, prima della milestone 00.2.
