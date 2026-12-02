@@ -11,6 +11,8 @@ var _perspective: OptionButton
 var _status_label: Label
 var _log_label: Label
 var _table_area: Control
+var _claim_tris_button: Button
+var _risk_poker_button: Button
 var _log_lines: Array[String] = []
 
 func _ready() -> void:
@@ -60,6 +62,12 @@ func _build_shell() -> void:
 	var next_button := _button("Next Turn DEBUG")
 	next_button.pressed.connect(_next_turn)
 	controls.add_child(next_button)
+	_claim_tris_button = _button("Claim Tris")
+	_claim_tris_button.pressed.connect(_claim_tris)
+	controls.add_child(_claim_tris_button)
+	_risk_poker_button = _button("Risk Poker")
+	_risk_poker_button.pressed.connect(_risk_poker)
+	controls.add_child(_risk_poker_button)
 	var restore_button := _button("Restore Revealed")
 	restore_button.pressed.connect(_restore_revealed)
 	controls.add_child(restore_button)
@@ -107,6 +115,22 @@ func _unhandled_input(event: InputEvent) -> void:
 func _return_to_hub() -> void:
 	get_tree().change_scene_to_file(DEVELOPMENT_HUB_SCENE)
 
+func _claim_tris() -> void:
+	var viewer_id := StringName("player-%d" % (_viewer_index + 1))
+	if _state.claim_tris(viewer_id):
+		_log_events()
+	else:
+		_log("Illegal Claim Tris rejected")
+	_render()
+
+func _risk_poker() -> void:
+	var viewer_id := StringName("player-%d" % (_viewer_index + 1))
+	if _state.risk_poker(viewer_id):
+		_log_events()
+	else:
+		_log("Illegal Risk Poker rejected")
+	_render()
+
 func _next_turn() -> void:
 	if _state == null:
 		return
@@ -129,7 +153,7 @@ func _change_perspective(index: int) -> void:
 func _on_selection_pressed(token: StringName) -> void:
 	var viewer_id := StringName("player-%d" % (_viewer_index + 1))
 	if _state.reveal_selection(viewer_id, token):
-		_log("Reveal accepted: %s" % token)
+		_log_events()
 	else:
 		_log("Illegal selection rejected: %s" % token)
 	_render()
@@ -143,14 +167,17 @@ func _render() -> void:
 	for player_index in range(_state.players.size()):
 		_perspective.add_item("Player %d" % (player_index + 1))
 	_perspective.select(_viewer_index)
-	_status_label.text = "Seed: %d    Turn: %d    Active: %s    Viewer: %s    Reveal buffer: %d    Deck integrity: %s" % [
+	_status_label.text = "Seed: %d    Turn: %d    Phase: %s    Active: %s    Viewer: %s    Reveal buffer: %d    Deck integrity: %s" % [
 		_state.config.seed_value,
 		observation.turn_number,
+		observation.turn_phase,
 		observation.active_player_id,
 		observation.viewer_id,
 		observation.public_reveals.size(),
 		"PASS" if _state.validate_integrity() else "FAIL"
 	]
+	_claim_tris_button.disabled = observation.viewer_id != observation.active_player_id or observation.turn_phase != LootCombinationEngine.AWAITING_TRIS_POKER_DECISION
+	_risk_poker_button.disabled = observation.viewer_id != observation.active_player_id or observation.turn_phase != LootCombinationEngine.AWAITING_TRIS_POKER_DECISION
 	_log_label.text = "Log: " + " | ".join(_log_lines)
 	for child in _table_area.get_children():
 		child.queue_free()
@@ -201,7 +228,15 @@ func _build_table(observation: LootPlayerObservation) -> void:
 		player_box.add_theme_constant_override("separation", 4)
 		panel.add_child(player_box)
 		var name_label := Label.new()
-		name_label.text = "%s%s" % [player_view[&"display_name"], "  • ACTIVE" if is_active else ""]
+		var trophies: Dictionary = player_view[&"trophies"]
+		name_label.text = "%s%s\nT:%d  S:%d  P:%d  Cards:%d" % [
+			player_view[&"display_name"],
+			"  • ACTIVE" if is_active else "",
+			int(trophies.get(&"T", 0)),
+			int(trophies.get(&"S", 0)),
+			int(trophies.get(&"P", 0)),
+			int(player_view.get(&"conquered_card_count", 0))
+		]
 		name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		name_label.add_theme_color_override("font_color", Color("#f1e2bd"))
 		player_box.add_child(name_label)
@@ -216,6 +251,10 @@ func _build_table(observation: LootPlayerObservation) -> void:
 			var hand_text := "?"
 			if hand_index < hand_values.size():
 				hand_text = str(hand_values[hand_index])
+			else:
+				var public_hand_value: Variant = _public_hand_value(observation, player_view[&"player_id"], hand_index)
+				if public_hand_value != null:
+					hand_text = str(public_hand_value)
 			if selectable.has(token):
 				var hand_button := _card_button(hand_text, Color("#f1e2bd"))
 				hand_button.tooltip_text = "Accessible hand extreme"
@@ -236,6 +275,12 @@ func _public_center_values(observation: LootPlayerObservation) -> Dictionary:
 		if reveal[&"source"] == &"center":
 			result[reveal[&"position_index"]] = reveal[&"value"]
 	return result
+
+func _public_hand_value(observation: LootPlayerObservation, owner_id: StringName, position_index: int) -> Variant:
+	for reveal in observation.public_reveals:
+		if reveal[&"source"] == &"hand" and reveal[&"owner_id"] == owner_id and reveal[&"position_index"] == position_index:
+			return reveal[&"value"]
+	return null
 
 func _player_anchors(seat_index: int) -> Vector4:
 	match seat_index:
@@ -302,3 +347,7 @@ func _log(message: String) -> void:
 	_log_lines.append(message)
 	if _log_lines.size() > 4:
 		_log_lines.pop_front()
+
+func _log_events() -> void:
+	for event in _state.last_events:
+		_log("%s: %s" % [event.event_type, event.message])

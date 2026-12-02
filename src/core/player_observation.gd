@@ -4,6 +4,7 @@ extends RefCounted
 var viewer_id: StringName
 var active_player_id: StringName
 var turn_number: int
+var turn_phase: StringName
 var players: Array[Dictionary] = []
 var center_positions: Array[Dictionary] = []
 var selectable_cards: Array[Dictionary] = []
@@ -14,6 +15,7 @@ static func from_state(state: LootGameState, requested_viewer: StringName) -> Lo
 	observation.viewer_id = requested_viewer
 	observation.active_player_id = state.get_active_player_id()
 	observation.turn_number = state.turn_number
+	observation.turn_phase = state.turn_state.attempt_status
 	for player in state.players:
 		var player_view: Dictionary = {
 			&"player_id": player.player_id,
@@ -22,6 +24,7 @@ static func from_state(state: LootGameState, requested_viewer: StringName) -> Lo
 			&"hand_size": player.hand.size(),
 			&"is_active": player.player_id == observation.active_player_id,
 			&"trophies": player.trophy_counts.duplicate(true),
+			&"conquered_card_count": player.conquered_card_count,
 			&"hand_values": []
 		}
 		if player.player_id == requested_viewer:

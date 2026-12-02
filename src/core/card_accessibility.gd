@@ -3,6 +3,8 @@ extends RefCounted
 
 static func get_available_references(state: LootGameState) -> Array[LootCardReference]:
 	var result: Array[LootCardReference] = []
+	if state.turn_state.attempt_status == LootCombinationEngine.AWAITING_TRIS_POKER_DECISION or state.turn_state.attempt_status == LootCombinationEngine.TURN_RESOLUTION:
+		return result
 	for center_index in range(state.center_cards.size()):
 		var center_card := state.center_cards[center_index]
 		if center_card != null and not state.turn_state.contains_card(center_card.id):

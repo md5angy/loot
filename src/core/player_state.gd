@@ -8,6 +8,7 @@ var hand: Array[LootCard] = []
 var trophy_counts: Dictionary = {&"T": 0, &"S": 0, &"P": 0}
 var clue_tokens: int = 1
 var personal_failures: int = 0
+var conquered_card_count: int = 0
 
 func _init(configured_id: StringName, configured_seat: int, configured_name: String) -> void:
 	player_id = configured_id

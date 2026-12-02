@@ -38,3 +38,10 @@
 - Trasformata la bootstrap scene in Development Hub.
 - Collegati Deck Playground e Game Table Playground con Back to Menu ed ESC.
 - Aggiunti test headless delle transizioni di scena.
+
+## 0.3.0 — Development Sprint 003
+
+- Implementato il riconoscimento automatico di tris e sequenze.
+- Implementati claim tris, rischio poker, conquista atomica e ripristino dei fallimenti.
+- Aggiunti eventi di dominio, state machine esplicita e Combination Lab.
+- Aggiornato Game Table Playground con trofei, carte conquistate e controlli Claim/Risk.

@@ -32,7 +32,7 @@ In alternativa aprire `project.godot` nell'editor Godot 4.3 e avviare la scena p
 
 ## Stato e roadmap
 
-Stato corrente: fondazione tecnica, baseline Royal Orders e primo modello Card/Deck. Non sono presenti regole di partita, bot, networking o grafica definitiva.
+Stato corrente: fondazione tecnica, baseline Royal Orders e motore iniziale di combinazioni/rischio. Non sono presenti gettoni runtime, Royal Orders runtime, bot, networking o grafica definitiva.
 
 La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.md). La milestone 00.1.1 è chiusa documentalmente; le milestone successive restano pianificate e non iniziate.
 
@@ -41,5 +41,7 @@ Il regolamento canonico approvato è [docs/design/loot-rulebook-v01.md](docs/des
 I contratti tecnici sono in [docs/architecture/core-contracts-v01.md](docs/architecture/core-contracts-v01.md). Per eseguire i test del modello Card/Deck: `.\tools\development\run-core-tests.ps1`.
 
 Il playground interattivo è avviabile con: `& 'C:\Users\MILLER\Documents\Godot_v4.3\Godot_v4.3-stable_win64.exe' --path . --editor --scene res://scenes/debug/game_table_playground.tscn`.
+
+Il Combination Lab è raggiungibile dal Development Hub e consente di eseguire fixture deterministiche con il Core Engine reale.
 
 Avviando il progetto normalmente con F5 si apre il Development Hub, da cui sono raggiungibili Deck Playground e Game Table Playground. Entrambi dispongono di `Back to Menu` e di ritorno tramite ESC.

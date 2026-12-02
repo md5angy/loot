@@ -20,7 +20,7 @@ Stato: baseline tecnica iniziale per milestone 00.2–01.0. I contratti sono doc
 | `GameConfig` | Setup giocatori, soglie, seed, catalogo | Parametri espliciti e versionati |
 | `RoyalOrder` | Famiglia, ID, multinsieme T/S/P | Ordine pubblico, non consumabile |
 | `Trophy` | T, S o P conquistato | Persistente; P non implica T |
-| `TurnState` | Giocatore attivo, carte rivelate, percorso | Una sola combinazione/trofeo per turno |
+| `TurnState` | Giocatore attivo, buffer, percorso e fase | Una sola combinazione/trofeo per turno |
 | `GameAction` | Comando richiesto da un giocatore o bot | Validato dal Core; nessuna informazione nascosta |
 | `GameEvent` | Risultato deterministico di un'azione | Auditabile e riproducibile con stesso seed |
 | `PlayerObservation` | Vista autorizzata per un giocatore | Non contiene carte private altrui o stato nascosto |
@@ -36,4 +36,4 @@ Con identici `GameConfig`, seed, azioni valide e stato iniziale, il Core deve pr
 
 ## Azioni ed eventi futuri
 
-Azioni previste: `StartGame`, `UseClue`, `RevealCard`, `AcceptTris`, `RiskPoker`, `EndTurn`. Eventi previsti: `GameStarted`, `CardRevealed`, `CombinationCompleted`, `TrophyAwarded`, `TurnFailed`, `RoyalReset`, `GameWon`. Non sono implementati in questo sprint.
+Azioni implementate nel Core: `RevealCard`, `ClaimTris`, `RiskPoker`; `EndTurn` resta solo DEBUG. Eventi implementati: `card_revealed`, `combination_recognized`, `tris_ready_for_decision`, `poker_attempt_started`, `combination_conquered`, `attempt_failed`, `trophy_awarded`, `cards_restored`, `turn_concluded`, `next_player`. `UseClue`, Royal Reset, ordini e vittoria restano punti di integrazione futuri.

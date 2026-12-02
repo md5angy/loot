@@ -64,10 +64,9 @@ layout_mode = 2
 [node name="NewGameButton" type="Button" parent="Center"]
 custom_minimum_size = Vector2(0, 42)
 layout_mode = 2
-theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
 theme_override_font_sizes/font_size = 20
-text = "NEW GAME  —  AVAILABLE IN 01.4"
 disabled = true
+text = "NEW GAME  —  AVAILABLE IN 01.4"
 
 [node name="GameTableButton" type="Button" parent="Center"]
 unique_name_in_owner = true
@@ -84,20 +83,18 @@ theme_override_font_sizes/font_size = 20
 text = "DECK PLAYGROUND"
 
 [node name="CombinationLabButton" type="Button" parent="Center"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 42)
 layout_mode = 2
-theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
 theme_override_font_sizes/font_size = 20
-text = "COMBINATION LAB  —  SPRINT 003"
-disabled = true
+text = "COMBINATION LAB"
 
 [node name="SimulationLabButton" type="Button" parent="Center"]
 custom_minimum_size = Vector2(0, 42)
 layout_mode = 2
-theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
 theme_override_font_sizes/font_size = 20
-text = "SIMULATION LAB  —  PLANNED"
 disabled = true
+text = "SIMULATION LAB  —  PLANNED"
 
 [node name="ExitButton" type="Button" parent="Center"]
 unique_name_in_owner = true
