@@ -39,3 +39,5 @@ La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.m
 Il regolamento canonico approvato è [docs/design/loot-rulebook-v01.md](docs/design/loot-rulebook-v01.md); la validazione del catalogo è in [tools/analysis/validate-royal-orders.ps1](tools/analysis/validate-royal-orders.ps1).
 
 I contratti tecnici sono in [docs/architecture/core-contracts-v01.md](docs/architecture/core-contracts-v01.md). Per eseguire i test del modello Card/Deck: `.\tools\development\run-core-tests.ps1`.
+
+Il playground interattivo è avviabile con: `& 'C:\Users\MILLER\Documents\Godot_v4.3\Godot_v4.3-stable_win64.exe' --path . --editor --scene res://scenes/debug/game_table_playground.tscn`.

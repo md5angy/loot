@@ -26,3 +26,9 @@
 - Definiti i contratti iniziali Core/Application/Presentation.
 - Implementati `LootCard` e `LootDeck` con shuffle seedable e validazione del mazzo.
 - Aggiunti test headless senza dipendenze esterne e Deck Playground separato.
+
+## 0.2.0 — Development Sprint 002
+
+- Implementati GameConfig, PlayerState, GameState, TurnState, accessibilità e PlayerObservation.
+- Aggiunte distribuzione deterministica, turni DEBUG, reveal buffer e ripristino senza mutazione permanente.
+- Aggiunti test headless Game Table e scena DEBUG interattiva.

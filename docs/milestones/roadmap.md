@@ -23,5 +23,8 @@
 
 ## Sprint 001
 
-- 01.0 — Card Model & Deck: implementazione iniziale in corso; Card/Deck e test headless presenti.
-- 01.1 — Game State & Turn Flow: pianificata, non iniziata.
+- 01.0 — Card Model & Deck: completata nello Sprint 001.
+- 01.1 — Game State & Player Model: completata nello Sprint 002.
+- 01.2 — Card Distribution & Turn Management: completata nello Sprint 002.
+- 01.3 — Card Accessibility & Reveal: completata nello Sprint 002.
+- 01.4 — Rules Integration: pianificata, non iniziata.
