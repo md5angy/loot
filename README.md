@@ -1,2 +1,36 @@
-# loot
-A fantasy-themed multiplayer card game focused on memory, deduction, strategy and risk-taking. 
+# LOOT!
+
+LOOT! è un gioco di carte fantasy 2D per Windows e Steam, centrato su memoria, deduzione, strategia e rischio. Questa repository contiene la fondazione tecnica della milestone 00.0; il gameplay non è ancora implementato.
+
+## Obiettivi
+
+- Partite brevi e accessibili contro bot, con multiplayer online previsto in seguito.
+- Presentazione da taverna medievale: tavolo verde rotondo, legno massiccio, goblin e carte leggibili.
+- Supporto iniziale italiano/inglese e modello buy-to-play senza pubblicità.
+
+## Stack e requisiti
+
+- Godot 4.3 Stable, GDScript tipizzato e Compatibility Renderer.
+- Windows, Git/GitHub e Godot headless per le verifiche.
+- GodotSteam, GUT e altre dipendenze sono candidate future e non sono installate.
+- Gli script accettano un percorso Godot configurabile e non richiedono modifiche al PATH.
+
+## Avvio
+
+```powershell
+.\tools\development\check-godot.ps1 -GodotPath 'C:\percorso\Godot_v4.3-stable_win64_console.exe'
+.\tools\development\run-project.ps1 -GodotPath 'C:\percorso\Godot_v4.3-stable_win64.exe'
+.\tools\development\validate-project.ps1 -GodotPath 'C:\percorso\Godot_v4.3-stable_win64_console.exe'
+```
+
+In alternativa aprire `project.godot` nell'editor Godot 4.3 e avviare la scena principale. La finestra usa una viewport logica 1920×1080, override iniziale 1280×720 e scaling `canvas_items`, adatto a UI 2D ridimensionabile.
+
+## Struttura
+
+`src/` conterrà i layer di codice; `scenes/` le scene; `assets/` gli asset; `content/` i dati; `tests/` le verifiche; `tools/` gli strumenti; `docs/` design, architettura, arte, roadmap, decisioni e audit.
+
+## Stato e roadmap
+
+Stato corrente: fondazione tecnica/documentale e bootstrap scene provvisoria. Non sono presenti regole, bot, networking o grafica definitiva.
+
+La roadmap completa è in [docs/milestones/roadmap.md](docs/milestones/roadmap.md). Il prossimo passo è la specifica del game design nella milestone 00.1.
