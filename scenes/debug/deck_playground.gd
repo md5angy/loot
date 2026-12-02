@@ -1,6 +1,7 @@
 extends Control
 
 const Deck = preload("res://src/core/deck.gd")
+const DEVELOPMENT_HUB_SCENE: String = "res://scenes/bootstrap/project_foundation.tscn"
 
 var _deck: LootDeck
 
@@ -11,9 +12,18 @@ var _deck: LootDeck
 func _ready() -> void:
 	_deck = Deck.new(1001)
 	_seed_input.text = "1001"
+	%BackButton.pressed.connect(_return_to_hub)
 	%ShuffleButton.pressed.connect(_on_shuffle_pressed)
 	%ResetButton.pressed.connect(_on_reset_pressed)
 	_render()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		_return_to_hub()
+		get_viewport().set_input_as_handled()
+
+func _return_to_hub() -> void:
+	get_tree().change_scene_to_file(DEVELOPMENT_HUB_SCENE)
 
 func _on_shuffle_pressed() -> void:
 	var seed_value := _read_seed()

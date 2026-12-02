@@ -32,3 +32,9 @@
 - Implementati GameConfig, PlayerState, GameState, TurnState, accessibilità e PlayerObservation.
 - Aggiunte distribuzione deterministica, turni DEBUG, reveal buffer e ripristino senza mutazione permanente.
 - Aggiunti test headless Game Table e scena DEBUG interattiva.
+
+## 0.2.1 — Sprint 002.1
+
+- Trasformata la bootstrap scene in Development Hub.
+- Collegati Deck Playground e Game Table Playground con Back to Menu ed ESC.
+- Aggiunti test headless delle transizioni di scena.

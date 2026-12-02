@@ -28,3 +28,4 @@
 - 01.2 — Card Distribution & Turn Management: completata nello Sprint 002.
 - 01.3 — Card Accessibility & Reveal: completata nello Sprint 002.
 - 01.4 — Rules Integration: pianificata, non iniziata.
+- 02.1 — Development Hub & Scene Navigation: completata nello Sprint 002.1.

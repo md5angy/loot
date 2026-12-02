@@ -2,6 +2,7 @@ extends Control
 
 const GameConfig = preload("res://src/core/game_config.gd")
 const GameState = preload("res://src/core/game_state.gd")
+const DEVELOPMENT_HUB_SCENE: String = "res://scenes/bootstrap/project_foundation.tscn"
 
 var _state: LootGameState
 var _viewer_index: int = 0
@@ -43,6 +44,9 @@ func _build_shell() -> void:
 	var controls := HBoxContainer.new()
 	controls.add_theme_constant_override("separation", 8)
 	content.add_child(controls)
+	var back_button := _button("Back to Menu")
+	back_button.pressed.connect(_return_to_hub)
+	controls.add_child(back_button)
 	_seed_input = LineEdit.new()
 	_seed_input.custom_minimum_size = Vector2(130, 38)
 	_seed_input.placeholder_text = "seed"
@@ -94,6 +98,14 @@ func _new_game() -> void:
 	_log_lines.clear()
 	_log("New Game: seed %d" % seed_value)
 	_render()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		_return_to_hub()
+		get_viewport().set_input_as_handled()
+
+func _return_to_hub() -> void:
+	get_tree().change_scene_to_file(DEVELOPMENT_HUB_SCENE)
 
 func _next_turn() -> void:
 	if _state == null:

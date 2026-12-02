@@ -41,3 +41,5 @@ Il regolamento canonico approvato è [docs/design/loot-rulebook-v01.md](docs/des
 I contratti tecnici sono in [docs/architecture/core-contracts-v01.md](docs/architecture/core-contracts-v01.md). Per eseguire i test del modello Card/Deck: `.\tools\development\run-core-tests.ps1`.
 
 Il playground interattivo è avviabile con: `& 'C:\Users\MILLER\Documents\Godot_v4.3\Godot_v4.3-stable_win64.exe' --path . --editor --scene res://scenes/debug/game_table_playground.tscn`.
+
+Avviando il progetto normalmente con F5 si apre il Development Hub, da cui sono raggiungibili Deck Playground e Game Table Playground. Entrambi dispongono di `Back to Menu` e di ritorno tramite ESC.

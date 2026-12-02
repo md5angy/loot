@@ -28,9 +28,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -260.0
-offset_top = -170.0
+offset_top = -320.0
 offset_right = 260.0
-offset_bottom = 170.0
+offset_bottom = 320.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 18
@@ -47,24 +47,61 @@ horizontal_alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(0.9, 0.88, 0.75, 1)
 theme_override_font_sizes/font_size = 30
-text = "Project Foundation"
+text = "THE ROYAL ORDERS"
 horizontal_alignment = 1
 
 [node name="Milestone" type="Label" parent="Center"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.78, 0.75, 0.62, 1)
 theme_override_font_sizes/font_size = 22
-text = "Milestone 00.0  •  Version 0.0.1"
+text = "Version 0.2.1  •  DEVELOPMENT BUILD"
 horizontal_alignment = 1
 
 [node name="Spacer" type="Control" parent="Center"]
-custom_minimum_size = Vector2(0, 20)
+custom_minimum_size = Vector2(0, 12)
 layout_mode = 2
 
-[node name="Exit" type="Button" parent="Center"]
+[node name="NewGameButton" type="Button" parent="Center"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
+theme_override_font_sizes/font_size = 20
+text = "NEW GAME  —  AVAILABLE IN 01.4"
+disabled = true
+
+[node name="GameTableButton" type="Button" parent="Center"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "GAME TABLE PLAYGROUND"
+
+[node name="DeckButton" type="Button" parent="Center"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "DECK PLAYGROUND"
+
+[node name="CombinationLabButton" type="Button" parent="Center"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
+theme_override_font_sizes/font_size = 20
+text = "COMBINATION LAB  —  SPRINT 003"
+disabled = true
+
+[node name="SimulationLabButton" type="Button" parent="Center"]
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+theme_override_colors/font_color_disabled = Color(0.55, 0.53, 0.46, 1)
+theme_override_font_sizes/font_size = 20
+text = "SIMULATION LAB  —  PLANNED"
+disabled = true
+
+[node name="ExitButton" type="Button" parent="Center"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_font_sizes/font_size = 24
-text = "Exit"
-
-[connection signal="pressed" from="Center/Exit" to="." method="_on_exit_pressed"]
+text = "EXIT"
