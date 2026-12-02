@@ -1,12 +1,10 @@
 # Open Questions
 
-## Funzionali — checkpoint 00.1.1
+## Funzionali — baseline approvata 00.1.1
 
-- Approvare il catalogo Royal Orders e il filtro di dominanza (105 configurazioni ammissibili su 125).
-- Scegliere una strategia di ricircolo e definire la raggiungibilità legale.
-- Definire ricompattazione delle mani e casi di più ordini completati nello stesso evento.
-- Validare il catalogo con simulazioni seedate per 2–6 giocatori e playtest.
-- Difficoltà dei bot, contenuti bilingue e UX restano aperti.
+- Catalogo, dominanza, Royal Reset, ricompattazione, trofei, vittoria multipla, tre ordini e riconoscimento automatico sono approvati e normati nel rulebook.
+- Restano da validare con simulazioni seedate 2–6 giocatori: durata, frequenza reset, vantaggio del primo giocatore e partite non terminate.
+- Difficoltà dei bot, contenuti bilingue e UX restano aperti per milestone future.
 
 ## Tecniche
 

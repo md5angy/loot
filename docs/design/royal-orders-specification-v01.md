@@ -1,6 +1,6 @@
 # LOOT! — The Royal Orders Specification v0.1
 
-Stato: **proposta per approvazione umana**. Questa specifica riconcilia la direzione di design della milestone 00.1.1; non autorizza l'implementazione del Core Game Engine.
+Stato: **approvata come baseline del prototipo**. Il rulebook canonico è [loot-rulebook-v01.md](loot-rulebook-v01.md); questa specifica conserva la tracciabilità delle decisioni della milestone 00.1.1.
 
 ## 1. Decisione di direzione
 

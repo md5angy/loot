@@ -19,3 +19,4 @@
 - Marcati punti, target 10, round finale e spareggi come proposta storica superata.
 - Aggiunti catalogo sperimentale, analisi delle 125 configurazioni e analisi degli stalli.
 - Aggiunto audit con classificazione **CONDITIONALLY READY**; nessun gameplay implementato.
+- Consolidata la baseline approvata: rulebook, Royal Reset, scenari di accettazione e ADR-0003.

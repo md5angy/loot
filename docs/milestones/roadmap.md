@@ -16,6 +16,7 @@
 - 00.0 — Project Foundation: repository, bootstrap, documentazione e verifiche.
 - 00.1 — Game Design Specification: proposta storica a punti, superata da 00.1.1.
 - 00.1.1 — Royal Orders Game Design Reconciliation: catalogo, analisi e audit, in attesa di approvazione umana.
+- 00.1.2 — Art Direction Exploration: tre direzioni artistiche, nove concept complessivi; pianificata, non iniziata.
 - 00.2 — Architecture & Contracts: contratti tra layer e dati.
 - 00.3 — Technical Feasibility: prove tecniche mirate.
 - 00.4 — Foundation Audit: audit della base prima del gameplay.

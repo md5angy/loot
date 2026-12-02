@@ -2,7 +2,7 @@
 
 ## Esito richiesto
 
-Classificazione proposta: **CONDITIONALLY READY**. La documentazione è coerente con la nuova direzione, ma il catalogo è sperimentale e restano da approvare ricircolo, accessibilità e parametri di generazione.
+Classificazione precedente: **CONDITIONALLY READY**. Le 11 decisioni sono ora approvate; il catalogo resta sperimentale e soggetto a bilanciamento, ma costituisce la baseline del prototipo.
 
 ## Decisioni consolidate
 
@@ -14,14 +14,19 @@ Restano validi mazzo, setup 4 giocatori 8+16, supporto 2–6, mani ordinate, est
 
 Punti, target 10, round finale, spareggi e vittoria per maggior punteggio non sono più regole attive. Le precedenti proposte restano consultabili solo come storia della milestone 00.1 e sono marcate superate nei documenti aggiornati.
 
-## Questioni per il product owner
+## Decisioni approvate dal product owner
 
-1. Approvare il catalogo v0.1 o richiedere modifiche.
-2. Approvare il filtro duro di dominanza e il conteggio 105/125.
-3. Scegliere una strategia di ricircolo, oppure autorizzare una prova separata.
-4. Definire la ricompattazione delle mani dopo la rimozione di carte.
-5. Confermare un trofeo per combinazione/turno e il comportamento nei casi di più ordini completati contemporaneamente.
-6. Approvare i test futuri 2–6 giocatori e le metriche di vantaggio del primo giocatore.
-7. Eseguire la verifica IP prima di qualunque pubblicazione commerciale.
+1. Catalogo v0.1 e filtro 105/125.
+2. Royal Reset come baseline.
+3. Ricompattazione mani.
+4. Un trofeo per turno e poker sostitutivo del tris.
+5. Completamento multiplo con una sola vittoria.
+6. Piano simulazioni 2–6 giocatori.
+7. Verifica IP professionale come prerequisito commerciale.
+8. Gettoni indizio definitivi.
+9. Tre ordini pubblici.
+10. Riconoscimento automatico delle combinazioni.
+
+Le decisioni sono dettagliate in ADR-0003 e nel rulebook canonico. Restano da misurare soltanto durata, bilanciamento e terminazione effettiva.
 
 La milestone 00.2 non inizia con questo documento.

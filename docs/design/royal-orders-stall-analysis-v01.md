@@ -17,7 +17,7 @@ La vittoria per Royal Orders è immediata quando un ordine è completato. Se nes
 
 Con quattro copie per valore, un poker consuma l'intero valore e un tris ne lascia una copia. Le sequenze consumano valori differenti e possono separare le copie residue in modo asimmetrico. Una conquista di S può quindi ridurre la probabilità futura di T/P per i suoi valori; l'effetto non è sempre monotono perché rimuovere carte può anche rendere più leggibili gli estremi.
 
-Il rischio poker è particolarmente sensibile al consumo: dopo una sequenza che usa una copia di un valore, il poker di quel valore richiede ancora quattro copie residue, impossibile se ne sono state rimosse due o più. Questa dipendenza deve essere osservata nelle simulazioni, non sostituita da probabilità casuali iniziali.
+Il rischio poker è particolarmente sensibile al consumo: con quattro copie iniziali, la rimozione di una sola copia rende già impossibile il poker di quel valore fino al successivo ricircolo. Questa dipendenza deve essere osservata nelle simulazioni, non sostituita da probabilità casuali iniziali.
 
 ## 3. Strategie di ricircolo o prevenzione
 

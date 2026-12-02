@@ -24,13 +24,13 @@ La matrice completa è il prodotto delle righe Merchant e delle colonne Explorer
 
 | Merchant | E01 | E02 | E03 | E04 | E05 |
 |---|---|---|---|---|---|
-| M01 | A A A A A | A A A A A | A A A A A | A D A A A | A D A A A |
-| M02 | A A A A A | A A A A A | A A A A A | A D A A A | A D A A A |
-| M03 | A D D D D | A D D D D | A A A A A | A D A A A | A D A A A |
-| M04 | A A A A A | A A A A A | A A A A A | A D A A A | A D A A A |
-| M05 | D A A D D | D D A A A | D D A D D | D A A A A | D D A A A |
+| M01 | AAAAA | AAAAA | AAAAA | ADAAA | ADAAA |
+| M02 | AAAAA | AAAAA | AAAAA | ADAAA | ADAAA |
+| M03 | AAAAA | DDDDD | AAAAA | ADAAA | ADAAA |
+| M04 | AAAAA | AAAAA | AAAAA | ADAAA | ADAAA |
+| M05 | DAAAA | DAAAA | DAAAA | DDAAA | DDAAA |
 
-In ogni cella i cinque simboli sono, nell'ordine, N01, N02, N03, N04, N05. Questa è una matrice di ammissibilità matematica, non una graduatoria.
+In ogni cella i cinque simboli sono, nell'ordine, N01, N02, N03, N04, N05. Questa è una matrice di ammissibilità matematica, non una graduatoria. La matrice è generata e verificata da `tools/analysis/validate-royal-orders.ps1`.
 
 ## 3. Disponibilità teorica
 
